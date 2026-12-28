@@ -1,16 +1,36 @@
-# Final Project Arsitektur Perangkat Lunak — ADD 3.0
+# FINAL PROJECT – ARSITEKTUR PERANGKAT LUNAK — ADD 3.0
 
-**Arsitektur Sistem Layanan KKN Tematik (Membangun Desa)**, subsistem Assignment & Assessment.
-Kelompok 05, Bagian II — Teknik Informatika, Fakultas Ilmu Komputer, Universitas Muslim Indonesia, 2026.
+## Arsitektur Sistem Layanan KKN Tematik (Membangun Desa)
 
-## Anggota
+Repository ini berisi dokumentasi Final Project mata kuliah **Arsitektur Perangkat Lunak** yang disusun oleh **Kelompok 05 – Bagian II**, Program Studi Teknik Informatika, Fakultas Ilmu Komputer, Universitas Muslim Indonesia.
 
-| No | Nama | Stambuk |
-|---|---|---|
-| 1 | Ashfy Nur Raihana | 13020240222 |
-| 2 | Eka Putri Aulia | 13020240235 |
-| 3 | Siti Mutiah Nurhaliza | 13020240325 |
-| 4 | Nabila Sinta Salsabila | 13020240241 |
+Proyek ini membahas perancangan arsitektur **Sistem Layanan KKN Tematik (Membangun Desa)** dengan menggunakan pendekatan **Attribute-Driven Design (ADD) 3.0**.
+
+## Tujuan Proyek
+
+Merancang sistem layanan KKN Tematik yang terintegrasi untuk mendukung pengelolaan proses pendaftaran peserta, penempatan desa, bimbingan dosen, pelaporan kegiatan, serta penilaian dan rekapitulasi hasil kegiatan KKN Tematik.
+
+## Ruang Lingkup Dokumentasi
+
+Dokumentasi proyek mencakup beberapa tahapan dan pembahasan sebagai berikut:
+
+1. Pendahuluan dan identifikasi permasalahan.
+2. Analisis driver arsitektur.
+3. Identifikasi kebutuhan fungsional dan atribut kualitas.
+4. Perancangan arsitektur melalui empat iterasi ADD.
+5. Architecture Decision Records (ADR).
+6. Diagram dan *architecture views* perangkat lunak.
+7. Evaluasi arsitektur.
+8. Kesimpulan dan penutup.
+
+## Anggota Kelompok 05 – Bagian II
+
+| No. | Nama Anggota |
+|:---:|---|
+| 1 | Ashfy Nur Raihana |
+| 2 | Eka Putri Aulia |
+| 3 | Siti Mutiah Nurhaliza |
+| 4 | Nabila Sinta Salsabila |
 
 ## Daftar isi
 
@@ -46,11 +66,24 @@ final-project/
 
 Data wawancara asli ada di folder [`bukti-data`](../bukti-data).
 
-## Yang masih harus dilengkapi
+## Informasi Akademik
 
-- [ ] Nama dosen pengampu: [isi]
-- [ ] Tanggal iterasi ADD dan ADR-005
-- [ ] Peserta dan tanggal evaluasi
-- [ ] PIC dan koordinator pada Lampiran C
-- [ ] Tautan commit tiap anggota
-- [ ] Sepakati target kualitas yang berbeda antardokumen (pemulihan dan beban uji)
+| Keterangan | Deskripsi |
+|---|---|
+| Mata Kuliah | Arsitektur Perangkat Lunak |
+| Metode Perancangan | Attribute-Driven Design (ADD) 3.0 |
+| Program Studi | Teknik Informatika |
+| Fakultas | Ilmu Komputer |
+| Universitas | Universitas Muslim Indonesia |
+| Tahun | 2026 |
+
+## Dokumentasi
+
+Dokumen lengkap hasil perancangan arsitektur perangkat lunak tersedia dalam repository ini dan dapat diakses melalui file laporan Final Project yang telah diunggah.
+
+---
+
+**Kelompok 05 – Bagian II**  
+Program Studi Teknik Informatika  
+Fakultas Ilmu Komputer  
+Universitas Muslim Indonesia
